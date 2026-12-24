@@ -2,5 +2,6 @@
   "name": "holzkit",
   "description": "Work queue, technical decisions, design simplification and runbooks",
   "version": "0.1.0",
-  "author": { "name": "Leonhard Holz" }
+  "author": { "name": "Leonhard Holz" },
+  "license": "MIT"
 }

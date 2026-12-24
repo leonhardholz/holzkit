@@ -1,0 +1,12 @@
+{
+  "name": "holzkit",
+  "description": "Leonhard Holz's Claude Code skills",
+  "owner": { "name": "Leonhard Holz" },
+  "plugins": [
+    {
+      "name": "holzkit",
+      "source": "./",
+      "description": "Work queue, technical decisions, design simplification and runbooks"
+    }
+  ]
+}
